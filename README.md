@@ -3,7 +3,7 @@
 [![NuGet](https://img.shields.io/nuget/v/Inertia.Core.svg)](https://www.nuget.org/packages/Inertia.Core/)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-> The official Inertia.js server-side adapter for ASP.NET Core
+> Inertia.js server-side adapter for ASP.NET Core
 
 Create modern single-page applications using classic server-side routing and controllers. No APIs required.
 

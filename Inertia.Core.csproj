@@ -7,13 +7,13 @@
     
     <!-- Package Metadata -->
     <PackageId>Inertia.Core</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Authors>Inertia.NET Contributors</Authors>
     <Description>Inertia.js adapter for ASP.NET Core - Build single-page apps using classic server-side routing and controllers.</Description>
     <PackageTags>inertia;spa;aspnetcore;mvc;serverside;rendering;ssr</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <RepositoryUrl>https://github.com/yourusername/inertia-dotnet</RepositoryUrl>
-    <PackageProjectUrl>https://github.com/yourusername/inertia-dotnet</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/ps-carvalho/Inertia.Core</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/ps-carvalho/Inertia.Core</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
   </PropertyGroup>
